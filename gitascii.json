@@ -11542,7 +11542,6 @@
           "r",
           "js",
           "reactnative",
-          "bootstrap",
           "sass",
           "flask",
           "laravel",
@@ -11554,17 +11553,19 @@
           "figma",
           "netlify",
           "postman",
-          "vscode"
+          "vscode",
+          "tailwind"
         ],
         "animationDuration": 600,
-        "animationPreviewKey": 13
+        "animationPreviewKey": 13,
+        "perLine": 12
       },
       "locked": false,
       "zIndex": 6,
       "visible": true,
       "position": {
         "x": 0,
-        "y": 851
+        "y": 847
       },
       "widgetId": "tech-stack",
       "instanceId": "widget_1786746878319"
@@ -11634,9 +11635,9 @@
         "shineY": 50,
         "rotateX": 0,
         "rotateY": 0,
-        "imageUrl": "https://assets.tcgdex.net/en/swsh/swsh10.5/030/low.webp",
+        "imageUrl": "https://assets.tcgdex.net/en/tcgp/P-A/010/low.webp",
         "intensity": 1,
-        "cardRawUrl": "https://assets.tcgdex.net/en/swsh/swsh10.5/030/low.webp",
+        "cardRawUrl": "https://assets.tcgdex.net/en/tcgp/P-A/010/low.webp",
         "enableHolo": false,
         "searchCards": [
           {
@@ -12147,8 +12148,9 @@
       "config": {
         "noBg": true,
         "showTitle": false,
-        "hideBorder": false,
-        "hideDecorations": true
+        "hideBorder": true,
+        "hideDecorations": true,
+        "theme": "flat"
       },
       "locked": false,
       "zIndex": 20,
@@ -12191,12 +12193,12 @@
         "customName": "MichaelAcostaDev",
         "repoSortBy": "updated",
         "showUptime": true,
-        "accentColor": "#3fb950",
+        "accentColor": "#e6edf3",
         "borderColor": "#30363d",
         "customRoles": "Full Stack Developer, Linux User, Turning coffee into code,",
         "showWebsite": false,
         "showLocation": true,
-        "secondaryColor": "#39c5cf",
+        "secondaryColor": "#8b949e",
         "backgroundColor": "transparent",
         "lockAspectRatio": true,
         "showTerminalPrompt": true,
@@ -12264,7 +12266,7 @@
   "templateId": "terminal",
   "profileSlug": "default",
   "metadata": {
-    "revision": "rev_1793646255826_c6rs5",
-    "updatedAt": "2026-11-02T19:04:19.419Z"
+    "revision": "rev_1794589386101_gnjor",
+    "updatedAt": "2026-11-13T17:03:12.149Z"
   }
 }
