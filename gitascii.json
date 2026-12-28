@@ -12251,23 +12251,6 @@
       "locked": false,
       "visible": true,
       "zIndex": 26
-    },
-    {
-      "instanceId": "widget_d0a5f57c-3abe-479c-8374-565f9bd07e66",
-      "widgetId": "winxp-window",
-      "name": "Winxp-window Widget",
-      "position": {
-        "x": 0,
-        "y": 3112
-      },
-      "size": {
-        "width": 780,
-        "height": 380
-      },
-      "config": {},
-      "locked": false,
-      "visible": true,
-      "zIndex": 23
     }
   ],
   "globalStyles": {
@@ -12285,7 +12268,7 @@
   "templateId": "terminal",
   "profileSlug": "default",
   "metadata": {
-    "revision": "rev_1798474136452_n4xd1",
-    "updatedAt": "2026-12-28T16:08:59.139Z"
+    "revision": "rev_1798474164338_nkamy",
+    "updatedAt": "2026-12-28T16:09:27.206Z"
   }
 }
