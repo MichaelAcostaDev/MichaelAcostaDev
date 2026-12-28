@@ -11524,8 +11524,8 @@
     {
       "name": "Tech-stack Widget",
       "size": {
-        "width": 800,
-        "height": 140
+        "width": 600,
+        "height": 156
       },
       "config": {
         "customTitle": "",
@@ -11564,8 +11564,8 @@
       "zIndex": 6,
       "visible": true,
       "position": {
-        "x": 0,
-        "y": 847
+        "x": 112,
+        "y": 833
       },
       "widgetId": "tech-stack",
       "instanceId": "widget_1786746878319"
@@ -11963,7 +11963,7 @@
       "visible": true,
       "position": {
         "x": 0,
-        "y": 2680
+        "y": 2664
       },
       "widgetId": "codeweb-hero-orbit",
       "instanceId": "widget_1786748517686"
@@ -12245,10 +12245,29 @@
         "width": 636,
         "height": 163
       },
-      "config": {},
+      "config": {
+        "mcBiome": "mesa"
+      },
       "locked": false,
       "visible": true,
       "zIndex": 26
+    },
+    {
+      "instanceId": "widget_d0a5f57c-3abe-479c-8374-565f9bd07e66",
+      "widgetId": "winxp-window",
+      "name": "Winxp-window Widget",
+      "position": {
+        "x": 0,
+        "y": 3112
+      },
+      "size": {
+        "width": 780,
+        "height": 380
+      },
+      "config": {},
+      "locked": false,
+      "visible": true,
+      "zIndex": 23
     }
   ],
   "globalStyles": {
@@ -12266,7 +12285,7 @@
   "templateId": "terminal",
   "profileSlug": "default",
   "metadata": {
-    "revision": "rev_1794589386101_gnjor",
-    "updatedAt": "2026-11-13T17:03:12.149Z"
+    "revision": "rev_1798474122362_loglt",
+    "updatedAt": "2026-12-28T16:08:45.931Z"
   }
 }
